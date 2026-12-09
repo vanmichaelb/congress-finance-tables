@@ -14,11 +14,11 @@ Each task links to the requirement (R#) or design item it serves.
       Done when: 3 members printed with name + FEC IDs.
       Result 2026-12-08: A1 confirmed. 538/539 current members have id.fec;
       members can have several IDs (House + Senate) - sum across all.
-- [ ] T1.2 Pull FEC totals for 1 House member + 1 senator; record exact field
+- [x] T1.2 Pull FEC totals for 1 House member + 1 senator; record exact field
       names for receipts, individual, other committees, candidate contribution,
       candidate loans (A2)
       Done when: field names written into design.md section 4.
-- [ ] T1.3 Check rate-limit headers on a response (A3)
+- [x] T1.3 Check rate-limit headers on a response (A3)
       Done when: limit + remaining noted in design.md.
 
 ## Phase 2 - Roster (R1-R3)
@@ -52,4 +52,5 @@ Each task links to the requirement (R#) or design item it serves.
 ## Phase 6 - Wrap-up (R15)
 - [ ] T6.1 README: how to rebuild from scratch
 - [ ] T6.2 Run every acceptance check in requirements section 8; tick them off
+
 

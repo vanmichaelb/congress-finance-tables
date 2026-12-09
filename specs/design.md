@@ -64,13 +64,19 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - Dollars shown rounded ($1.2M, $850K); exact value on hover (title attribute).
   CSV keeps exact values.
 
-## 8. Assumptions to verify (first task = spike)
-- A1. Legislator JSON files carry FEC IDs under id.fec.
-- A2. FEC candidate totals endpoint returns per-cycle receipts, individual
-  contributions, other-committee contributions, candidate contributions and
-  candidate loans - confirm exact field names.
-- A3. Rate limit is ~1,000 requests/hour for an api.data.gov key.
-
+## 8. Verified facts (spike, 2026-12-08)
+- A1 CONFIRMED. FEC IDs under id.fec; 538/539 current members have one or more.
+  Members can hold several IDs (e.g. House then Senate) -> sum across all.
+- A2 CONFIRMED. Endpoint: /v1/candidate/{id}/totals/?per_page=100&full_election=false
+  Fields: receipts, individual_contributions,
+  other_political_committee_contributions, candidate_contribution,
+  loans_made_by_candidate. One row per two-year cycle (e.g. 2022 =
+  2021-01-01 to 2022-12-31).
+  RULE: ignore rows where cycle is empty (Pelosi: 20 such rows alongside
+  20 real cycles 1988-2026). Meaning of those rows: HYPOTHESIS, not needed.
+- A3 CORRECTED. Limit is 60 requests per MINUTE (X-RateLimit-Limit: 60;
+  remaining reset after 65s). Throttle at 1 req/sec -> ~700 calls in ~12 min.
 ## 9. Decisions log
 - 2026-12-08: OPEN-D1 -> Elite = top 5%, All-Star = next 15% of career_rank.
 - 2026-12-08: OPEN-D2 -> rounded dollars, exact on hover; exact in CSV.
+
