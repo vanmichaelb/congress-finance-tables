@@ -1,0 +1,52 @@
+﻿# Tasks - Congress Finance Tables
+
+Status: [ ] todo  [~] in progress  [x] done
+Each task links to the requirement (R#) or design item it serves.
+
+## Phase 0 - Setup
+- [x] T0.1 GitHub profile + repo skeleton
+- [x] T0.2 requirements.md v0.2
+- [x] T0.3 design.md v0.2
+- [x] T0.4 FEC API key in .env (git-ignored), test call OK
+
+## Phase 1 - Spike (verify assumptions A1-A3)
+- [ ] T1.1 Download legislators-current.json; confirm FEC IDs live under id.fec (A1)
+      Done when: 3 members printed with name + FEC IDs.
+- [ ] T1.2 Pull FEC totals for 1 House member + 1 senator; record exact field
+      names for receipts, individual, other committees, candidate contribution,
+      candidate loans (A2)
+      Done when: field names written into design.md section 4.
+- [ ] T1.3 Check rate-limit headers on a response (A3)
+      Done when: limit + remaining noted in design.md.
+
+## Phase 2 - Roster (R1-R3)
+- [ ] T2.1 src/01_get_roster.ps1: download current + historical files
+- [ ] T2.2 Filter to terms overlapping the 118th; one record per person
+- [ ] T2.3 Flag delegates / resident commissioner
+      Done when: count printed by chamber; total checked against an official
+      118th Congress member list (incl. departures and replacements).
+
+## Phase 3 - FEC pull (R4, R5, R9, R16)
+- [ ] T3.1 src/02_get_fec.ps1: read key from .env; fetch totals per FEC ID
+- [ ] T3.2 Local cache in data/raw/fec/; skip cached IDs; -Refresh switch
+- [ ] T3.3 Throttle + clean resume on HTTP 429
+- [ ] T3.4 Name-search fallback for members without FEC IDs; log matches
+      Done when: every roster member has FEC data or is listed in the log.
+
+## Phase 4 - Build (R6-R11)
+- [ ] T4.1 src/03_build.ps1: cycle 2022 figures + lifetime sum across all IDs
+- [ ] T4.2 Cycle rank + career rank (competition ranking); no-data unranked
+- [ ] T4.3 Career tiers (Elite top 5%, All-Star next 15%)
+- [ ] T4.4 Write members_118.json + .csv with metadata; copy to docs/data/
+      Done when: spot-checks in requirements section 8 pass.
+
+## Phase 5 - Web page (R10, R12)
+- [ ] T5.1 docs/index.html: load JSON, render table, rounded $ with hover
+- [ ] T5.2 Sort by header click; search; chamber/party/state filters
+- [ ] T5.3 Footer: sources, pulled_at, limitation L1; chamber/party colours
+- [ ] T5.4 Turn on GitHub Pages (main branch, /docs folder)
+      Done when: live URL works on laptop and phone.
+
+## Phase 6 - Wrap-up (R15)
+- [ ] T6.1 README: how to rebuild from scratch
+- [ ] T6.2 Run every acceptance check in requirements section 8; tick them off
