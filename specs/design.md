@@ -44,7 +44,8 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   - cycle_rank by cycle_receipts
   - career_rank by lifetime_receipts
   - ties broken for display only by name A-Z
-- Career tier from career_rank percentile (see OPEN-D1).
+- Career tier from career_rank percentile: Elite = top 5%, All-Star = next 15%;
+  everyone else has no tier. Members without lifetime data get no tier.
 - Outputs: data/processed/members_118.json and .csv; copy JSON to docs/data/.
 - Metadata in the JSON: sources, pulled_at (UTC), congress, cycle.
 
@@ -60,6 +61,8 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - Default sort: cycle_rank ascending. No-data rows shown at the bottom with a flag.
 - Footer: sources, pulled_at date, note for limitation L1.
 - Chamber and party colours (carry over to the card game later).
+- Dollars shown rounded ($1.2M, $850K); exact value on hover (title attribute).
+  CSV keeps exact values.
 
 ## 8. Assumptions to verify (first task = spike)
 - A1. Legislator JSON files carry FEC IDs under id.fec.
@@ -68,7 +71,6 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   candidate loans - confirm exact field names.
 - A3. Rate limit is ~1,000 requests/hour for an api.data.gov key.
 
-## 9. Open design questions
-- OPEN-D1. Career tiers: name of the second tier, and the cut-offs
-  (proposal: Elite = top 5% career_rank, second tier = next 15%).
-- OPEN-D2. Show dollars rounded ($1.2M) with exact value on hover, or exact always?
+## 9. Decisions log
+- 2026-12-08: OPEN-D1 -> Elite = top 5%, All-Star = next 15% of career_rank.
+- 2026-12-08: OPEN-D2 -> rounded dollars, exact on hover; exact in CSV.
