@@ -1,0 +1,13 @@
+﻿# Secrets - never commit
+.env
+*.key
+secrets/
+
+# Raw downloads (large; re-fetchable from public sources)
+data/raw/*
+!data/raw/.gitkeep
+
+# Windows / editor clutter
+Thumbs.db
+desktop.ini
+.vscode/
