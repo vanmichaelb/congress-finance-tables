@@ -10,8 +10,10 @@ Each task links to the requirement (R#) or design item it serves.
 - [x] T0.4 FEC API key in .env (git-ignored), test call OK
 
 ## Phase 1 - Spike (verify assumptions A1-A3)
-- [ ] T1.1 Download legislators-current.json; confirm FEC IDs live under id.fec (A1)
+- [x] T1.1 Download legislators-current.json; confirm FEC IDs live under id.fec (A1)
       Done when: 3 members printed with name + FEC IDs.
+      Result 2026-12-08: A1 confirmed. 538/539 current members have id.fec;
+      members can have several IDs (House + Senate) - sum across all.
 - [ ] T1.2 Pull FEC totals for 1 House member + 1 senator; record exact field
       names for receipts, individual, other committees, candidate contribution,
       candidate loans (A2)
@@ -50,3 +52,4 @@ Each task links to the requirement (R#) or design item it serves.
 ## Phase 6 - Wrap-up (R15)
 - [ ] T6.1 README: how to rebuild from scratch
 - [ ] T6.2 Run every acceptance check in requirements section 8; tick them off
+
