@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.1)
+﻿# Design - Congress Finance Tables (v0.3)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -19,9 +19,13 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - Download both legislator files to data/raw/.
 - Keep a member if any term overlaps the 118th Congress:
   term.start < 2025-01-03 AND term.end > 2023-01-03.
+- Use the FIRST term that overlaps the 118th (how the member started) for
+  chamber, party, state and district.
 - Chamber from term type (sen / rep); delegates and the resident commissioner
   are "rep" terms for territories (AS, DC, GU, MP, PR, VI) -> flagged is_delegate.
-- Party/state/district from the term that overlaps the 118th (latest if several).
+- If a later overlapping term changes chamber or party, fill `note` with how
+  it ended (e.g. "Moved to the Senate during the 118th"). Schiff and Kim
+  show as House; Manchin shows as Democrat.
 - Output: one record per person (bioguide ID = unique key).
 
 ## 4. Script 02 - FEC pull (src/02_get_fec.ps1)
@@ -38,7 +42,8 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - Per member, summed across all of their FEC IDs (e.g. House then Senate):
   - cycle_receipts, cycle_individual, cycle_pac (other committees),
     cycle_self (candidate contributions + candidate loans)
-  - lifetime_receipts = sum of receipts over every cycle on record
+  - lifetime_receipts = sum of receipts over every cycle up to and
+    including the stat cycle (2022 for the 118th); later cycles ignored (R5)
 - No cycle-2022 record at all -> has_cycle_data = false, ranks left blank.
 - Ranks (both chambers together), standard competition ranking (1, 2, 2, 4):
   - cycle_rank by cycle_receipts
@@ -46,13 +51,17 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   - ties broken for display only by name A-Z
 - Career tier from career_rank percentile: Elite = top 5%, All-Star = next 15%;
   everyone else has no tier. Members without lifetime data get no tier.
+  Cutoffs to be revisited after the first build (CG-12).
 - Outputs: data/processed/members_118.json and .csv; copy JSON to docs/data/.
 - Metadata in the JSON: sources, pulled_at (UTC), congress, cycle.
+- The output is a fixed snapshot of its window (R18): no cycle after the
+  stat cycle is ever used, so later data cannot change it.
 
 ## 6. Data record (members_118.json)
   bioguide_id, name, chamber, party, state, district, is_delegate,
   fec_ids[], has_cycle_data, cycle_receipts, cycle_individual, cycle_pac,
-  cycle_self, cycle_rank, lifetime_receipts, career_rank, career_tier
+  cycle_self, cycle_rank, lifetime_receipts, career_rank, career_tier,
+  note (empty unless chamber or party changed during the Congress)
 
 ## 7. Web page (docs/index.html)
 - Plain HTML + vanilla JavaScript, no build step, no framework.
@@ -76,7 +85,14 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   20 real cycles 1988-2026). Meaning of those rows: HYPOTHESIS, not needed.
 - A3 CORRECTED. Limit is 60 requests per MINUTE (X-RateLimit-Limit: 60;
   remaining reset after 65s). Throttle at 1 req/sec -> ~700 calls in ~12 min.
+
 ## 9. Decisions log
 - 2026-12-08: OPEN-D1 -> Elite = top 5%, All-Star = next 15% of career_rank.
 - 2026-12-08: OPEN-D2 -> rounded dollars, exact on hover; exact in CSV.
+- 2026-12-10: Lifetime sum stops at the stat cycle (section 5, R5).
+- 2026-12-10: Members who switched show how they started, plus a `note`
+  (sections 3 and 6). CORRECTED: replaces "latest if several".
+- 2026-12-10: OPEN-D1 kept at 5% / 15%; revisit after the first build (CG-12).
+- 2026-12-15: Heading v0.1 -> v0.3. Commit 7e4a322 called it v0.2, but the
+  heading was never changed.
 

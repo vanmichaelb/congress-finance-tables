@@ -1,4 +1,4 @@
-﻿# Requirements - Congress Finance Tables (v0.2)
+﻿# Requirements - Congress Finance Tables (v0.3)
 
 ## 1. Purpose
 Publish free, interactive, ranked tables of campaign-finance data for every
@@ -16,9 +16,14 @@ later supply card stats for the Congress battle card game.
 - R4. Cycle stats use the **2-year cycle before the session starts**
   (for the 118th: the 2021-2022 cycle), applied the same way to the Senate and the House.
 - R5. Each member also gets **lifetime total receipts**, counted from the
-  **earliest FEC records available** (no cut-off year).
+  **earliest FEC records available** up to and including the cycle used
+  for cycle stats (R4). For the 118th: cycles through 2022. Later cycles
+  are not counted.
 - R6. Lifetime receipts place members into **career tiers**: "Elite" plus a
   second tier (thresholds to be set in design).
+- R18. Each cycle is historic. A Congress's table is a fixed snapshot of
+  its data window, like one season's set of baseball cards: later cycles
+  never change it. The next Congress gets its own table.
 
 ## 4. Table features
 - R7. Two rankings, each across **both chambers combined**:
@@ -41,6 +46,8 @@ later supply card stats for the Congress battle card game.
 - R15. Reproducible: one documented script run rebuilds the data from the public sources.
 - R16. API keys are never committed (kept in `.env`, which is git-ignored).
 - R17. Sources: FEC OpenFEC API; the `unitedstates/congress-legislators` dataset.
+- R19. These specs win over the handoff and older docs, unless a dated
+  Decisions line changes them.
 
 ## 6. Known limitations
 - L1. FEC records from early cycles are less complete; lifetime totals for
@@ -62,3 +69,9 @@ later supply card stats for the Congress battle card game.
 - 2026-12-08: OPEN-1 -> add funding-type columns (R9).
 - 2026-12-08: OPEN-2 -> lifetime from earliest FEC records (R5, L1).
 - 2026-12-08: OPEN-3 -> rank by both cycle and career receipts (R7).
+- 2026-12-10: Lifetime receipts stop at the cycle-stat cycle (2022 for the
+  118th). Replaces "no cut-off year" in R5.
+- 2026-12-10: R9 kept as written (self = own contributions + loans).
+  Party-contribution column deferred (CG-06).
+- 2026-12-10: Specs win over the handoff and older docs (R19).
+- 2026-12-15: Each cycle is historic; tables are fixed snapshots (R18).

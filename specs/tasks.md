@@ -17,7 +17,7 @@ Each task links to the requirement (R#) or design item it serves.
 - [x] T1.2 Pull FEC totals for 1 House member + 1 senator; record exact field
       names for receipts, individual, other committees, candidate contribution,
       candidate loans (A2)
-      Done when: field names written into design.md section 4.
+      Done when: field names written into design.md section 8.
 - [x] T1.3 Check rate-limit headers on a response (A3)
       Done when: limit + remaining noted in design.md.
 
