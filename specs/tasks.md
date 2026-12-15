@@ -22,7 +22,10 @@ Each task links to the requirement (R#) or design item it serves.
       Done when: limit + remaining noted in design.md.
 
 ## Phase 2 - Roster (R1-R3)
-- [ ] T2.1 src/01_get_roster.ps1: download current + historical files
+- [x] T2.1 src/01_get_roster.ps1: download current + historical files
+      Done when: both files saved in data/raw/ and bioguide counts printed.
+      Result 2026-12-15: current 539 IDs (1,473,494 bytes); historical
+      12,232 IDs (13,481,332 bytes).
 - [ ] T2.2 Filter to terms overlapping the 118th; one record per person
 - [ ] T2.3 Flag delegates / resident commissioner
       Done when: count printed by chamber; total checked against an official
