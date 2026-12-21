@@ -31,9 +31,11 @@ Each task links to the requirement (R#) or design item it serves.
       show as House, Manchin as Democrat, each with a note.
       Result 2026-12-20: 554 records, 554 unique IDs; Senate 103, House 451
       (incl. 6 delegates). Counted by starting chamber.
-- [ ] T2.3 Flag delegates / resident commissioner
+- [x] T2.3 Flag delegates / resident commissioner
       Done when: count printed by chamber; total checked against an official
       118th Congress member list (incl. departures and replacements).
+      Result 2026-12-20: 6 delegates flagged. All 554 bioguide IDs match the
+      Congress.gov API list for the 118th; none missing on either side.
 
 ## Phase 3 - FEC pull (R4, R5, R9, R16)
 - [ ] T3.1 src/02_get_fec.ps1: read key from .env; fetch totals per FEC ID

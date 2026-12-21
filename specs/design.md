@@ -89,6 +89,9 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   20 real cycles 1988-2026). Meaning of those rows: HYPOTHESIS, not needed.
 - A3 CORRECTED. Limit is 60 requests per MINUTE (X-RateLimit-Limit: 60;
   remaining reset after 65s). Throttle at 1 req/sec -> ~700 calls in ~12 min.
+- Roster CONFIRMED 2026-12-20 against the Library of Congress list (554 = 554,
+  same bioguide IDs): api.congress.gov/v3/member/congress/118?currentMember=false
+  The api.data.gov key in .env works there too. Party/state/district not checked.
 
 ## 9. Decisions log
 - 2026-12-08: OPEN-D1 -> Elite = top 5%, All-Star = next 15% of career_rank.
