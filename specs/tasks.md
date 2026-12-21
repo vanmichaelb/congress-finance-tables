@@ -26,7 +26,11 @@ Each task links to the requirement (R#) or design item it serves.
       Done when: both files saved in data/raw/ and bioguide counts printed.
       Result 2026-12-15: current 539 IDs (1,473,494 bytes); historical
       12,232 IDs (13,481,332 bytes).
-- [ ] T2.2 Filter to terms overlapping the 118th; one record per person
+- [x] T2.2 Filter to terms overlapping the 118th; one record per person
+      Done when: roster_118.json written with no duplicate IDs; Schiff and Kim
+      show as House, Manchin as Democrat, each with a note.
+      Result 2026-12-20: 554 records, 554 unique IDs; Senate 103, House 451
+      (incl. 6 delegates). Counted by starting chamber.
 - [ ] T2.3 Flag delegates / resident commissioner
       Done when: count printed by chamber; total checked against an official
       118th Congress member list (incl. departures and replacements).

@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.3)
+﻿# Design - Congress Finance Tables (v0.4)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -21,9 +21,13 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   term.start < 2025-01-03 AND term.end > 2023-01-03.
 - Use the FIRST term that overlaps the 118th (how the member started) for
   chamber, party, state and district.
+- Party = the party_affiliations entry in effect on the member's first day in
+  the 118th; if the term has no such list, the term's own party.
+  CORRECTED 2026-12-20: Manchin has ONE term marked Independent; his switch
+  is only recorded in party_affiliations.
 - Chamber from term type (sen / rep); delegates and the resident commissioner
   are "rep" terms for territories (AS, DC, GU, MP, PR, VI) -> flagged is_delegate.
-- If a later overlapping term changes chamber or party, fill `note` with how
+- If chamber or party changes later in the 118th, fill `note` with how
   it ended (e.g. "Moved to the Senate during the 118th"). Schiff and Kim
   show as House; Manchin shows as Democrat.
 - Output: one record per person (bioguide ID = unique key).
@@ -95,4 +99,6 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - 2026-12-10: OPEN-D1 kept at 5% / 15%; revisit after the first build (CG-12).
 - 2026-12-15: Heading v0.1 -> v0.3. Commit 7e4a322 called it v0.2, but the
   heading was never changed.
+- 2026-12-20: Party is read from party_affiliations (section 3). CORRECTED:
+  the first-term rule alone would show Manchin as Independent.
 
