@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.4)
+﻿# Design - Congress Finance Tables (v0.5)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -43,7 +43,8 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 ## 5. Script 03 - build (src/03_build.ps1)
 - Cycle = the two-year period ending the year before the Congress starts.
   118th (starts 2023) -> cycle 2022 (Jan 2021 - Dec 2022).
-- Per member, summed across all of their FEC IDs (e.g. House then Senate):
+- Per member, summed across all of their House and Senate FEC IDs (H and S);
+  IDs starting with P (presidential) are skipped (R20):
   - cycle_receipts, cycle_individual, cycle_pac (other committees),
     cycle_self (candidate contributions + candidate loans)
   - lifetime_receipts = sum of receipts over every cycle up to and
@@ -79,7 +80,8 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 
 ## 8. Verified facts (spike, 2026-12-08)
 - A1 CONFIRMED. FEC IDs under id.fec; 538/539 current members have one or more.
-  Members can hold several IDs (e.g. House then Senate) -> sum across all.
+  Members can hold several IDs (e.g. House then Senate) -> sum across all
+  House and Senate IDs (R20).
 - A2 CONFIRMED. Endpoint: /v1/candidate/{id}/totals/?per_page=100&full_election=false
   Fields: receipts, individual_contributions,
   other_political_committee_contributions, candidate_contribution,
@@ -104,4 +106,5 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   heading was never changed.
 - 2026-12-20: Party is read from party_affiliations (section 3). CORRECTED:
   the first-term rule alone would show Manchin as Independent.
+- 2026-12-20: IDs starting with P are skipped in the sums (section 5, R20).
 

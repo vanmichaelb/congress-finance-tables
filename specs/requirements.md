@@ -1,4 +1,4 @@
-﻿# Requirements - Congress Finance Tables (v0.3)
+﻿# Requirements - Congress Finance Tables (v0.4)
 
 ## 1. Purpose
 Publish free, interactive, ranked tables of campaign-finance data for every
@@ -19,6 +19,8 @@ later supply card stats for the Congress battle card game.
   **earliest FEC records available** up to and including the cycle used
   for cycle stats (R4). For the 118th: cycles through 2022. Later cycles
   are not counted.
+- R20. Cycle and lifetime totals count **House and Senate campaigns only**.
+  FEC IDs starting with P (presidential) are left out for every member.
 - R6. Lifetime receipts place members into **career tiers**: "Elite" plus a
   second tier (thresholds to be set in design).
 - R18. Each cycle is historic. A Congress's table is a fixed snapshot of
@@ -57,7 +59,7 @@ later supply card stats for the Congress battle card game.
 - The card game, NFTs, portraits/card art, the 119th Congress (next, using the same workflow).
 
 ## 8. Acceptance criteria
-- [ ] Member count matches the official roster for everyone who served in the 118th.
+- [x] Member count matches the official roster for everyone who served in the 118th.
 - [ ] Spot-check: 5 members' cycle totals and funding-type figures match their FEC.gov pages.
 - [ ] Spot-check: 3 members' lifetime totals match the sum of their FEC cycles.
 - [ ] Both ranks are correct (ties handled the same way every time).
@@ -75,3 +77,5 @@ later supply card stats for the Congress battle card game.
   Party-contribution column deferred (CG-06).
 - 2026-12-10: Specs win over the handoff and older docs (R19).
 - 2026-12-15: Each cycle is historic; tables are fixed snapshots (R18).
+- 2026-12-20: Presidential campaign money is left out (R20). The source does
+  not list a presidential ID for everyone who ran (e.g. Sanders).
