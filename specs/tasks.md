@@ -38,11 +38,14 @@ Each task links to the requirement (R#) or design item it serves.
       Congress.gov API list for the 118th; none missing on either side.
 
 ## Phase 3 - FEC pull (R4, R5, R9, R16)
-- [ ] T3.1 src/02_get_fec.ps1: read key from .env; fetch totals per FEC ID
-- [ ] T3.2 Local cache in data/raw/fec/; skip cached IDs; -Refresh switch
-- [ ] T3.3 Throttle + clean resume on HTTP 429
-- [ ] T3.4 Name-search fallback for members without FEC IDs; log matches
+- [x] T3.1 src/02_get_fec.ps1: read key from .env; fetch totals per FEC ID
+- [x] T3.2 Local cache in data/raw/fec/; skip cached IDs; -Refresh switch
+- [x] T3.3 Throttle + clean resume on HTTP 429
+- [x] T3.4 Name-search fallback for members without FEC IDs; log matches
       Done when: every roster member has FEC data or is listed in the log.
+      Result 2026-12-20: 645 candidate IDs + 2 committees saved, 0 failed.
+      No FEC record: Butler, Helmy. 541 of 554 have 2022 data; the other 13
+      joined after the 2022 election. HTTP 429 retry never triggered, untested.
 
 ## Phase 4 - Build (R6-R11)
 - [ ] T4.1 src/03_build.ps1: cycle 2022 figures + lifetime sum across all IDs

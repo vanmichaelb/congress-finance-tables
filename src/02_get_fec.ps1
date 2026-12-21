@@ -51,3 +51,13 @@ foreach ($m in $roster) {
 }
 "members: $(@($roster).Count) | fetched: $fetched | cached: $cached | failed: $($failed.Count) $($failed -join ', ')"
 "no FEC ID: $($noId -join ', ')"
+
+# T3.4: members whose totals are missing from their candidate record (design section 4)
+foreach ($fix in (Import-Csv (Join-Path $PSScriptRoot 'fec_committee_fixes.csv'))) {
+  $out = Join-Path $cache "$($fix.committee_id).json"
+  if ((Test-Path $out) -and -not $Refresh) { "fix: $($fix.name) | $($fix.committee_id) | cached"; continue }
+  Start-Sleep -Milliseconds 1100
+  $body = (Invoke-WebRequest -Uri "https://api.open.fec.gov/v1/committee/$($fix.committee_id)/totals/?per_page=100" -Headers $headers -UseBasicParsing).Content
+  [IO.File]::WriteAllText($out, $body)
+  "fix: $($fix.name) | $($fix.committee_id) | fetched"
+}

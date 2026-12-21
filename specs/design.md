@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.5)
+﻿# Design - Congress Finance Tables (v0.6)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -39,6 +39,9 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - Throttle: ~1 request/sec; stop and resume cleanly on HTTP 429.
 - Members with no FEC IDs in the roster: search FEC by name + state + office;
   log every fallback match to data/raw/fec_matches.log for manual review.
+  CORRECTED 2026-12-20: done by hand, no log file. Butler and Helmy: no match.
+- Gaps in the FEC candidate totals (Ivey, Self): fetch the campaign committee's
+  totals too. Listed in src/fec_committee_fixes.csv; section 5 adds them in.
 
 ## 5. Script 03 - build (src/03_build.ps1)
 - Cycle = the two-year period ending the year before the Congress starts.
@@ -107,4 +110,5 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - 2026-12-20: Party is read from party_affiliations (section 3). CORRECTED:
   the first-term rule alone would show Manchin as Independent.
 - 2026-12-20: IDs starting with P are skipped in the sums (section 5, R20).
+- 2026-12-20: Committee totals fill gaps in candidate totals (section 4).
 
