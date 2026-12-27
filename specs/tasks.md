@@ -48,7 +48,11 @@ Each task links to the requirement (R#) or design item it serves.
       joined after the 2022 election. HTTP 429 retry never triggered, untested.
 
 ## Phase 4 - Build (R6-R11)
-- [ ] T4.1 src/03_build.ps1: cycle 2022 figures + lifetime sum across all IDs
+- [x] T4.1 src/03_build.ps1: cycle 2022 figures + lifetime sum across all IDs
+      Result 2026-12-27: 541 of 554 have 2022 data. Totals match the known
+      figures for Pelosi, Klobuchar, Ivey, Self, Welch and James. 33 members
+      have gaps before 2022. Known gap: Rosendale's 2018 Senate campaign
+      (S8MT00234) is not in the roster source; affects lifetime only.
 - [ ] T4.2 Cycle rank + career rank (competition ranking); no-data unranked
 - [ ] T4.3 Career tiers (Elite top 5%, All-Star next 15%)
 - [ ] T4.4 Write members_118.json + .csv with metadata; copy to docs/data/
