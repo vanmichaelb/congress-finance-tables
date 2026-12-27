@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.8)
+﻿# Design - Congress Finance Tables (v0.9)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -31,7 +31,7 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   it ended (e.g. "Moved to the Senate during the 118th"). Schiff and Kim
   show as House; Manchin shows as Democrat.
 - Output: one record per person (bioguide ID = unique key).
-- Frozen copy: data/snapshots/roster_118.json (554 records). Script 03 reads
+- Frozen copy: data/snapshots/roster_118.json (554 records). Scripts 02 and 03 read
   this copy. Script 01 only writes to data/raw/. SHA256:
   B879BFE42E715AE2C2331A98B506424EE1565ED21ACBAD4E14579C0C2ECC1D92
 
@@ -45,6 +45,10 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   CORRECTED 2026-12-20: done by hand, no log file. Butler and Helmy: no match.
 - Gaps in the FEC candidate totals (Ivey, Self): fetch the campaign committee's
   totals too. Listed in src/fec_committee_fixes.csv; section 5 adds them in.
+- FEC IDs missing from the roster source are listed in src/fec_id_fixes.csv.
+  Scripts 02 and 03 add them to the roster in memory. CORRECTED 2026-12-27:
+  the source does not list every campaign (Rosendale, Carper, Case). Other
+  members have not been searched yet (CG-27).
 
 ## 5. Script 03 - build (src/03_build.ps1)
 - Cycle = the two-year period ending the year before the Congress starts.
@@ -123,4 +127,6 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - 2026-12-27: CG-24 -> option A, FEC totals as published plus a note
   (section 5, L2). Possible 2022 overlap: Welch up to 2,116,628.57, James up
   to 217,032.28.
+- 2026-12-27: CG-27 -> missing FEC IDs go in src/fec_id_fixes.csv; the frozen
+  roster stays as it is (section 4).
 

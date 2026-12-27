@@ -13,7 +13,13 @@ $line = Get-Content (Join-Path $root '.env') | Where-Object { $_ -match '^\s*FEC
 if (-not $line) { throw 'FEC_API_KEY not found in .env' }
 $headers = @{ 'X-Api-Key' = ($line -replace '^\s*FEC_API_KEY\s*=\s*', '').Trim().Trim('"').Trim("'") }
 
-$roster = [IO.File]::ReadAllText((Join-Path $raw 'roster_118.json')) | ConvertFrom-Json
+$roster = [IO.File]::ReadAllText((Join-Path $root 'data/snapshots/roster_118.json')) | ConvertFrom-Json
+# FEC IDs missing from the roster source (CG-27). The frozen roster is not changed.
+foreach ($x in (Import-Csv (Join-Path $PSScriptRoot 'fec_id_fixes.csv'))) {
+  $p = $roster | Where-Object { $_.bioguide_id -eq $x.bioguide_id }
+  if (-not $p) { throw "Not in roster: $($x.name)" }
+  if ($p.fec_ids -notcontains $x.fec_id) { $p.fec_ids = @($p.fec_ids) + $x.fec_id }
+}
 if ($Only) {
   $want = $Only -split ',' | ForEach-Object { $_.Trim() }
   $roster = @($roster | Where-Object { $want -contains $_.bioguide_id })

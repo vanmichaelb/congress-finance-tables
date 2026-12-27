@@ -53,6 +53,8 @@ Each task links to the requirement (R#) or design item it serves.
       figures for Pelosi, Klobuchar, Ivey, Self, Welch and James. 33 members
       have gaps before 2022. Known gap: Rosendale's 2018 Senate campaign
       (S8MT00234) is not in the roster source; affects lifetime only.
+      Fixed 2026-12-27: S8MT00234, H2DE00023 (Carper) and S6HI00180 (Case)
+      added through src/fec_id_fixes.csv. Full name search still open (CG-27).
 - [ ] T4.2 Cycle rank + career rank (competition ranking); no-data unranked
 - [ ] T4.3 Career tiers (Elite top 5%, All-Star next 15%)
 - [ ] T4.4 Write members_118.json + .csv with metadata; copy to docs/data/
