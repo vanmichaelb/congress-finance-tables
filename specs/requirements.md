@@ -1,4 +1,4 @@
-﻿# Requirements - Congress Finance Tables (v0.4)
+﻿# Requirements - Congress Finance Tables (v0.5)
 
 ## 1. Purpose
 Publish free, interactive, ranked tables of campaign-finance data for every
@@ -46,6 +46,8 @@ later supply card stats for the Congress battle card game.
 - R13. Cost: **$0**. Hosted on GitHub Pages; no paid servers or services.
 - R14. Home base: Windows PowerShell 5.1 on Van's laptop.
 - R15. Reproducible: one documented script run rebuilds the data from the public sources.
+  The 118th roster is read from the frozen copy in data/snapshots/, not
+  downloaded again (R18).
 - R16. API keys are never committed (kept in `.env`, which is git-ignored).
 - R17. Sources: FEC OpenFEC API; the `unitedstates/congress-legislators` dataset.
 - R19. These specs win over the handoff and older docs, unless a dated
@@ -79,3 +81,4 @@ later supply card stats for the Congress battle card game.
 - 2026-12-15: Each cycle is historic; tables are fixed snapshots (R18).
 - 2026-12-20: Presidential campaign money is left out (R20). The source does
   not list a presidential ID for everyone who ran (e.g. Sanders).
+- 2026-12-27: The 118th roster is frozen and committed to the repo (R15, R18).

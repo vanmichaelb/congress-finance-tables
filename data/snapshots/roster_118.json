@@ -1,0 +1,7297 @@
+[
+    {
+        "bioguide_id":  "C000127",
+        "name":  "Maria Cantwell",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8WA00194",
+                        "H2WA01054"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000367",
+        "name":  "Amy Klobuchar",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6MN00267"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000033",
+        "name":  "Bernard Sanders",
+        "chamber":  "Senate",
+        "party":  "Independent",
+        "state":  "VT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VT01016",
+                        "S4VT00033"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000802",
+        "name":  "Sheldon Whitehouse",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "RI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6RI00221"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001261",
+        "name":  "John Barrasso",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "WY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6WY00068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000437",
+        "name":  "Roger F. Wicker",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "MS",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MS01078",
+                        "S8MS00196"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001035",
+        "name":  "Susan M. Collins",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "ME",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6ME00159"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001056",
+        "name":  "John Cornyn",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2TX00106"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000563",
+        "name":  "Richard J. Durbin",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6IL00151",
+                        "H2IL20026"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000355",
+        "name":  "Mitch McConnell",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2KY00012"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001176",
+        "name":  "Jeff Merkley",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8OR00207"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000122",
+        "name":  "Jack Reed",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "RI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6RI00163",
+                        "H0RI02071"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000584",
+        "name":  "James E. Risch",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "ID",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8ID00092"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001181",
+        "name":  "Jeanne Shaheen",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NH",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0NH00219"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000805",
+        "name":  "Mark R. Warner",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6VA00093",
+                        "P80003023"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000555",
+        "name":  "Kirsten E. Gillibrand",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NY20167",
+                        "S0NY00410"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001088",
+        "name":  "Christopher A. Coons",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "DE",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0DE00092"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000055",
+        "name":  "Robert B. Aderholt",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6AL04098"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001230",
+        "name":  "Tammy Baldwin",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "WI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8WI00018",
+                        "S2WI00219"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001267",
+        "name":  "Michael F. Bennet",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0CO00211"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001257",
+        "name":  "Gus M. Bilirakis",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL09070"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B000490",
+        "name":  "Sanford D. Bishop, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2GA02031"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001243",
+        "name":  "Marsha Blackburn",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TN06030",
+                        "S8TN00337"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001277",
+        "name":  "Richard Blumenthal",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0CT00177"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001236",
+        "name":  "John Boozman",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AR03176",
+                        "S0AR00150"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001260",
+        "name":  "Vern Buchanan",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL13148"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C000059",
+        "name":  "Ken Calvert",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  41,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA37023"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001047",
+        "name":  "Shelley Moore Capito",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "WV",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WV02138",
+                        "S4WV00159"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001072",
+        "name":  "André Carson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IN",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IN07184"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001051",
+        "name":  "John R. Carter",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  31,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX31044"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001075",
+        "name":  "Bill Cassidy",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8LA00017",
+                        "S4LA00107"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001066",
+        "name":  "Kathy Castor",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL11126",
+                        "H6FL11134"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001080",
+        "name":  "Judy Chu",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  28,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA32101"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001067",
+        "name":  "Yvette D. Clarke",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NY11138"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001061",
+        "name":  "Emanuel Cleaver",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MO",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MO05234"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C000537",
+        "name":  "James E. Clyburn",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "SC",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2SC02042"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001068",
+        "name":  "Steve Cohen",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TN",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6TN09068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001053",
+        "name":  "Tom Cole",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OK04055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001059",
+        "name":  "Jim Costa",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  21,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA20082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001069",
+        "name":  "Joe Courtney",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CT02112"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C000880",
+        "name":  "Mike Crapo",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "ID",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8ID00027",
+                        "H2ID02034"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001087",
+        "name":  "Eric A. \"Rick\" Crawford",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0AR01083"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001063",
+        "name":  "Henry Cuellar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  28,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX23082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000096",
+        "name":  "Danny K. Davis",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4IL07037"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000197",
+        "name":  "Diana DeGette",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CO01141"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000216",
+        "name":  "Rosa L. DeLauro",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CT03072"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000616",
+        "name":  "Scott DesJarlais",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TN04195"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000600",
+        "name":  "Mario Diaz-Balart",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  26,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL25018"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000399",
+        "name":  "Lloyd Doggett",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  37,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4TX10028"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000459",
+        "name":  "Charles J. \"Chuck\" Fleischmann",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TN03254"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000450",
+        "name":  "Virginia Foxx",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NC05146"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000559",
+        "name":  "John Garamendi",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA10149"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000565",
+        "name":  "Paul A. Gosar",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0AZ01259"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000386",
+        "name":  "Chuck Grassley",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0IA00028"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000546",
+        "name":  "Sam Graves",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MO06073"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000553",
+        "name":  "Al Green",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4TX09095"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000568",
+        "name":  "H. Morgan Griffith",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "VA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0VA09055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000558",
+        "name":  "Brett Guthrie",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8KY02031"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001052",
+        "name":  "Andy Harris",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MD",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MD01094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001046",
+        "name":  "Martin Heinrich",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NM",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NM01224",
+                        "S2NM00088"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001047",
+        "name":  "James A. Himes",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CT04172"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001042",
+        "name":  "Mazie K. Hirono",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "HI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6HI02251",
+                        "S2HI00106"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001061",
+        "name":  "John Hoeven",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "ND",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0ND00093"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H000874",
+        "name":  "Steny H. Hoyer",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MD05155"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001058",
+        "name":  "Bill Huizenga",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MI02094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000288",
+        "name":  "Henry C. \"Hank\" Johnson, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6GA04129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000293",
+        "name":  "Ron Johnson",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0WI00197"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000289",
+        "name":  "Jim Jordan",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6OH04082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000009",
+        "name":  "Marcy Kaptur",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH09031"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000375",
+        "name":  "William R. Keating",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MA10082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000376",
+        "name":  "Mike Kelly",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0PA03271"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000575",
+        "name":  "James Lankford",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0OK05114",
+                        "S4OK00232"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000560",
+        "name":  "Rick Larsen",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WA02080"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000557",
+        "name":  "John B. Larson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CT01046"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000566",
+        "name":  "Robert E. Latta",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8OH05036"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000577",
+        "name":  "Mike Lee",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0UT00165"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000397",
+        "name":  "Zoe Lofgren",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  18,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA16049"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000491",
+        "name":  "Frank D. Lucas",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4OK06056"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000570",
+        "name":  "Ben Ray Luján",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NM",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NM03196",
+                        "S0NM00058"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000562",
+        "name":  "Stephen F. Lynch",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MA09072",
+                        "S0MA00083"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000133",
+        "name":  "Edward J. Markey",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MA07101",
+                        "S4MA00028"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001163",
+        "name":  "Doris O. Matsui",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA05195"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001157",
+        "name":  "Michael T. McCaul",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4TX10093"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001177",
+        "name":  "Tom McClintock",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA04152",
+                        "H6CA21135"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001143",
+        "name":  "Betty McCollum",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MN04049"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000312",
+        "name":  "James P. McGovern",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MA03022"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001137",
+        "name":  "Gregory W. Meeks",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NY06048"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001160",
+        "name":  "Gwen Moore",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WI",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WI04183"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000934",
+        "name":  "Jerry Moran",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "KS",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6KS01096",
+                        "S0KS00091"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001153",
+        "name":  "Lisa Murkowski",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AK",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4AK00099"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001169",
+        "name":  "Christopher Murphy",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CT05124",
+                        "S2CT00132"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001111",
+        "name":  "Patty Murray",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2WA00189"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000002",
+        "name":  "Jerrold Nadler",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY17071"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000015",
+        "name":  "Richard E. Neal",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MA02041"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000147",
+        "name":  "Eleanor Holmes Norton",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "DC",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H0DC00058"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000034",
+        "name":  "Frank Pallone, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NJ03073",
+                        "S6NJ00263"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000603",
+        "name":  "Rand Paul",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0KY00156"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000197",
+        "name":  "Nancy Pelosi",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA05035"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000595",
+        "name":  "Gary C. Peters",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MI09068",
+                        "S4MI00355"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000597",
+        "name":  "Chellie Pingree",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "ME",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8ME01120",
+                        "S0ME00038"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "Q000023",
+        "name":  "Mike Quigley",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IL05096"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000395",
+        "name":  "Harold Rogers",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0KY05015"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000575",
+        "name":  "Mike Rogers",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AL03032"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001176",
+        "name":  "Steve Scalise",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0LA01087"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001145",
+        "name":  "Janice D. Schakowsky",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IL09067"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001150",
+        "name":  "Adam B. Schiff",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  30,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA27085",
+                        "S4CA00555"
+                    ],
+        "note":  "Moved to the Senate during the 118th"
+    },
+    {
+        "bioguide_id":  "S000148",
+        "name":  "Charles E. Schumer",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8NY00082",
+                        "H0NY16010"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001183",
+        "name":  "David Schweikert",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4AZ06045",
+                        "H8AZ05097"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001189",
+        "name":  "Austin Scott",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0GA08099"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000185",
+        "name":  "Robert C. \"Bobby\" Scott",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6VA01117"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001184",
+        "name":  "Tim Scott",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0SC01279",
+                        "S4SC00240"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001185",
+        "name":  "Terri A. Sewell",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "AL",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0AL07086"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000344",
+        "name":  "Brad Sherman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  32,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA24113"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001148",
+        "name":  "Michael K. Simpson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "ID",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8ID02064"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000510",
+        "name":  "Adam Smith",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6WA09025"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001172",
+        "name":  "Adrian Smith",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NE03115"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000522",
+        "name":  "Christopher H. Smith",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NJ",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NJ04014"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001156",
+        "name":  "Linda T. Sánchez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  38,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA39078"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000193",
+        "name":  "Bennie G. Thompson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MS",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MS02068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000460",
+        "name":  "Mike Thompson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA01109"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000467",
+        "name":  "Glenn Thompson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA05071"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000250",
+        "name":  "John Thune",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "SD",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2SD00068",
+                        "H6SD00085"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000469",
+        "name":  "Paul Tonko",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  20,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NY21203"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000463",
+        "name":  "Michael R. Turner",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH03067",
+                        "H2OH03091"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000128",
+        "name":  "Chris Van Hollen",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MD08126",
+                        "S6MD03441"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000081",
+        "name":  "Nydia M. Velázquez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY00010"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000798",
+        "name":  "Tim Walberg",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MI07103"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000797",
+        "name":  "Debbie Wasserman Schultz",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  25,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4FL20023"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000187",
+        "name":  "Maxine Waters",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  43,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA23011"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000806",
+        "name":  "Daniel Webster",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL08208",
+                        "S4FL00256"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000800",
+        "name":  "Peter Welch",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "VT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6VT00160",
+                        "H8VT00034",
+                        "S2VT00235"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000795",
+        "name":  "Joe Wilson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2SC02059"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000808",
+        "name":  "Frederica S. Wilson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  24,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL17068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000804",
+        "name":  "Robert J. Wittman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "VA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VA01147"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000809",
+        "name":  "Steve Womack",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0AR03055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000779",
+        "name":  "Ron Wyden",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6OR00110",
+                        "H0OR03026"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "Y000064",
+        "name":  "Todd Young",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IN09070",
+                        "S6IN00191"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000369",
+        "name":  "Mark E. Amodei",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NV",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NV02395",
+                        "H1NV02017",
+                        "S0NV00237"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001278",
+        "name":  "Suzanne Bonamici",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OR01133"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000617",
+        "name":  "Suzan K. DelBene",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WA08046"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001184",
+        "name":  "Thomas Massie",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2KY04121"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001194",
+        "name":  "Brian Schatz",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "HI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4HI00136",
+                        "H6HI02244"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000454",
+        "name":  "Bill Foster",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IL14067",
+                        "H2IL11124"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000468",
+        "name":  "Dina Titus",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NV",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NV03036"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001095",
+        "name":  "Tom Cotton",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AR04083",
+                        "S4AR00103"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001068",
+        "name":  "Jared Huffman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA06259"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001287",
+        "name":  "Ami Bera",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA03078"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001285",
+        "name":  "Julia Brownley",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  26,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA00120"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000599",
+        "name":  "Raul Ruiz",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  25,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA36439"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000472",
+        "name":  "Mark Takano",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  39,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA43245"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000130",
+        "name":  "Juan Vargas",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  52,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA50026"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000608",
+        "name":  "Scott H. Peters",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  50,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA52089"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000462",
+        "name":  "Lois Frankel",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  22,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL14053",
+                        "H2FL22080"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000622",
+        "name":  "Tammy Duckworth",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6IL06141",
+                        "S6IL00292"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001282",
+        "name":  "Andy Barr",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0KY06104",
+                        "S6KY00286"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000817",
+        "name":  "Elizabeth Warren",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2MA00170"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000383",
+        "name":  "Angus S. King, Jr.",
+        "chamber":  "Senate",
+        "party":  "Independent",
+        "state":  "ME",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2ME00109"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000812",
+        "name":  "Ann Wagner",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MO02102"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000618",
+        "name":  "Steve Daines",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "MT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MT01060",
+                        "S2MT00096"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001067",
+        "name":  "Richard Hudson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC08185"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001096",
+        "name":  "Kevin Cramer",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "ND",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0ND01026",
+                        "H6ND00074",
+                        "S8ND00120"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000463",
+        "name":  "Deb Fischer",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2NE00094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001188",
+        "name":  "Grace Meng",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY06116"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000294",
+        "name":  "Hakeem S. Jeffries",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY10092"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001281",
+        "name":  "Joyce Beatty",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH03125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000295",
+        "name":  "David P. Joyce",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH14064"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000605",
+        "name":  "Scott Perry",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2PA04135"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001098",
+        "name":  "Ted Cruz",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2TX00312"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000814",
+        "name":  "Randy K. Weber, Sr.",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX14149"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001091",
+        "name":  "Joaquin Castro",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  20,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX35011"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000816",
+        "name":  "Roger Williams",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  25,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX33040",
+                        "S2TX00270"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000131",
+        "name":  "Marc A. Veasey",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  33,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX33073"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000384",
+        "name":  "Tim Kaine",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2VA00142"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000607",
+        "name":  "Mark Pocan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WI",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2WI02124"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000385",
+        "name":  "Robin L. Kelly",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL02172",
+                        "S6IL00474"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001195",
+        "name":  "Jason Smith",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MO08162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001288",
+        "name":  "Cory A. Booker",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4NJ00185"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001101",
+        "name":  "Katherine M. Clark",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MA05084"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000188",
+        "name":  "Donald Norcross",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NJ01084"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000370",
+        "name":  "Alma S. Adams",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NC12100"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000609",
+        "name":  "Gary J. Palmer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4AL06098"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001072",
+        "name":  "J. French Hill",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4AR02141"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000821",
+        "name":  "Bruce Westerman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AR",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4AR04048"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000574",
+        "name":  "Ruben Gallego",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "AZ",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4AZ07043",
+                        "S4AZ00139"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000623",
+        "name":  "Mark DeSaulnier",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA10073"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000371",
+        "name":  "Pete Aguilar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  33,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA31125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000582",
+        "name":  "Ted Lieu",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  36,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA33119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000474",
+        "name":  "Norma J. Torres",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  35,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA35031"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001103",
+        "name":  "Earl L. \"Buddy\" Carter",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4GA01039",
+                        "S6GA00374"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000583",
+        "name":  "Barry Loudermilk",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4GA11061"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000372",
+        "name":  "Rick W. Allen",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2GA12121"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001295",
+        "name":  "Mike Bost",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IL",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4IL12060"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001196",
+        "name":  "Seth Moulton",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MA06090",
+                        "S6MA00296"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001194",
+        "name":  "John R. Moolenaar",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MI04126"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000624",
+        "name":  "Debbie Dingell",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MI12079"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000294",
+        "name":  "Tom Emmer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MN",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MN06087"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000603",
+        "name":  "David Rouzer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC07096"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000822",
+        "name":  "Bonnie Watson Coleman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NJ12149"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001196",
+        "name":  "Elise M. Stefanik",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  21,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NY21079"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001296",
+        "name":  "Brendan F. Boyle",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4PA13199"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001291",
+        "name":  "Brian Babin",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  36,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6TX02079"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001292",
+        "name":  "Donald S. Beyer, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4VA08224"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000610",
+        "name":  "Stacey E. Plaskett",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VI",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H2VI00082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000189",
+        "name":  "Dan Newhouse",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WA04104"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000576",
+        "name":  "Glenn Grothman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WI06048"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000600",
+        "name":  "Aumua Amata Coleman Radewagen",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AS",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H4AS00036"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001198",
+        "name":  "Dan Sullivan",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AK",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4AK00214"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000295",
+        "name":  "Joni Ernst",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4IA00129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000476",
+        "name":  "Thom Tillis",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4NC00162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000605",
+        "name":  "Mike Rounds",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "SD",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4SD00049"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000388",
+        "name":  "Trent Kelly",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MS",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MS01131"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000585",
+        "name":  "Darin LaHood",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IL",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6IL18088"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000626",
+        "name":  "Warren Davidson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6OH08315"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001108",
+        "name":  "James Comer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KY",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6KY01110"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000296",
+        "name":  "Dwight Evans",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6PA02171"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000393",
+        "name":  "John Kennedy",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4LA00065"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001076",
+        "name":  "Margaret Wood Hassan",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NH",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6NH00091"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001113",
+        "name":  "Catherine Cortez Masto",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NV",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6NV00200"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001190",
+        "name":  "Bradley Scott Schneider",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL10068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001302",
+        "name":  "Andy Biggs",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6AZ05083"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000389",
+        "name":  "Ro Khanna",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA12055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000613",
+        "name":  "Jimmy Panetta",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  19,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA20152"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001112",
+        "name":  "Salud O. Carbajal",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  24,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA24303"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001300",
+        "name":  "Nanette Diaz Barragán",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  44,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA44103"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001110",
+        "name":  "J. Luis Correa",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  46,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA46116"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001303",
+        "name":  "Lisa Blunt Rochester",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "DE",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6DE00206",
+                        "S4DE00060"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000628",
+        "name":  "Neal P. Dunn",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL02208"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000609",
+        "name":  "John H. Rutherford",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL04105"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001200",
+        "name":  "Darren Soto",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL09179"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001199",
+        "name":  "Brian J. Mast",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  21,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL18097"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000391",
+        "name":  "Raja Krishnamoorthi",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6IL08147",
+                        "S6IL00482"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001299",
+        "name":  "Jim Banks",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6IN03229",
+                        "S4IN00196"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001198",
+        "name":  "Roger Marshall",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "KS",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6KS01179",
+                        "S0KS00315"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001077",
+        "name":  "Clay Higgins",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6LA03148"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000299",
+        "name":  "Mike Johnson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6LA04138"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000606",
+        "name":  "Jamie Raskin",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MD08457"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001301",
+        "name":  "Jack Bergman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MI01226"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001305",
+        "name":  "Ted Budd",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NC13129",
+                        "S2NC00505"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001298",
+        "name":  "Don Bacon",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NE02125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000583",
+        "name":  "Josh Gottheimer",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NJ05171"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000608",
+        "name":  "Jacky Rosen",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NV",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NV03139",
+                        "S8NV00156"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000297",
+        "name":  "Adriano Espaillat",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY13096"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000466",
+        "name":  "Brian K. Fitzpatrick",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6PA08277"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001199",
+        "name":  "Lloyd Smucker",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6PA16320"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000392",
+        "name":  "David Kustoff",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TN07103"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000581",
+        "name":  "Vicente Gonzalez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  34,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6TX15162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000375",
+        "name":  "Jodey C. Arrington",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  19,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6TX19099"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000298",
+        "name":  "Pramila Jayapal",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6WA07458"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000298",
+        "name":  "Ron Estes",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KS",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8KS04112"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000190",
+        "name":  "Ralph Norman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8SC05158",
+                        "S6SC04445"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000585",
+        "name":  "Jimmy Gomez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  34,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA34266"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001114",
+        "name":  "John R. Curtis",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8UT03238",
+                        "S4UT00282"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001203",
+        "name":  "Tina Smith",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8MN00578"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001079",
+        "name":  "Cindy Hyde-Smith",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "MS",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8MS00261"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001115",
+        "name":  "Michael Cloud",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  27,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX27049"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001306",
+        "name":  "Troy Balderson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8OH12180"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001082",
+        "name":  "Kevin Hern",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8OK01157",
+                        "S6OK04247"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001206",
+        "name":  "Joseph D. Morelle",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  25,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NY25105"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001205",
+        "name":  "Mary Gay Scanlon",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA07200"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001055",
+        "name":  "Ed Case",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "HI",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2HI02128"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001066",
+        "name":  "Steven Horsford",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NV",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NV04011"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001211",
+        "name":  "Greg Stanton",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "AZ",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8AZ09040"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001090",
+        "name":  "Josh Harder",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA10126"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000593",
+        "name":  "Mike Levin",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  49,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA49058"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000191",
+        "name":  "Joe Neguse",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CO02160"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001121",
+        "name":  "Jason Crow",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CO06229"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001081",
+        "name":  "Jahana Hayes",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CT",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CT05245"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001214",
+        "name":  "W. Gregory Steube",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8FL17053"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001208",
+        "name":  "Lucy McBath",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8GA06393"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000469",
+        "name":  "Russ Fulcher",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "ID",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8ID01124"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000586",
+        "name":  "Jesús G. \"Chuy\" García",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IL04134"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001117",
+        "name":  "Sean Casten",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IL06139"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "U000040",
+        "name":  "Lauren Underwood",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IL14174"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001307",
+        "name":  "James R. Baird",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IN04199"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000629",
+        "name":  "Sharice Davids",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "KS",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8KS03155"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000482",
+        "name":  "Lori Trahan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MA03106"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000617",
+        "name":  "Ayanna Pressley",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MA07032"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001208",
+        "name":  "Elissa Slotkin",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MI08102",
+                        "S4MI00470"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001215",
+        "name":  "Haley M. Stevens",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MI11254",
+                        "S6MI00426"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000481",
+        "name":  "Rashida Tlaib",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MI13250"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001119",
+        "name":  "Angie Craig",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MN02131",
+                        "S6MN00499"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000173",
+        "name":  "Ilhan Omar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MN05239"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001212",
+        "name":  "Pete Stauber",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MN",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MN08043"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000591",
+        "name":  "Michael Guest",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MS",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MS03125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000614",
+        "name":  "Chris Pappas",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NH",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NH01210",
+                        "S6NH00141"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000133",
+        "name":  "Jefferson Van Drew",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NJ",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NJ02166"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000394",
+        "name":  "Andy Kim",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NJ03206",
+                        "S4NJ00466"
+                    ],
+        "note":  "Moved to the Senate during the 118th"
+    },
+    {
+        "bioguide_id":  "L000590",
+        "name":  "Susie Lee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NV",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NV04020"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000172",
+        "name":  "Alexandria Ocasio-Cortez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NY15148"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000631",
+        "name":  "Madeleine Dean",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA04116"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001085",
+        "name":  "Chrissy Houlahan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA06087"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001204",
+        "name":  "Daniel Meuser",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA10147"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000302",
+        "name":  "John Joyce",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA13125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000610",
+        "name":  "Guy Reschenthaler",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PA",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA18199"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000480",
+        "name":  "William R. Timmons IV",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8SC04250"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000301",
+        "name":  "Dusty Johnson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SD",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8SD01055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001309",
+        "name":  "Tim Burchett",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TN02119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000612",
+        "name":  "John W. Rose",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TN06094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001120",
+        "name":  "Dan Crenshaw",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX02166"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000589",
+        "name":  "Lance Gooden",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX05144"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000468",
+        "name":  "Lizzie Fletcher",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX07140"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000299",
+        "name":  "Veronica Escobar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX16109"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000614",
+        "name":  "Chip Roy",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  21,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX21307"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000587",
+        "name":  "Sylvia R. Garcia",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  29,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX29052"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001118",
+        "name":  "Ben Cline",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "VA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VA06104"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001216",
+        "name":  "Kim Schrier",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8WA08189"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001213",
+        "name":  "Bryan Steil",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8WI01156"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001205",
+        "name":  "Carol D. Miller",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WV",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8WV03097"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001217",
+        "name":  "Rick Scott",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8FL00273"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001089",
+        "name":  "Josh Hawley",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8MO00160"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000592",
+        "name":  "Jared F. Golden",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "ME",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8ME02185"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001210",
+        "name":  "Gregory F. Murphy",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NC03172"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000687",
+        "name":  "Kweisi Mfume",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6MD03185",
+                        "H6MD07020",
+                        "H0MD07114"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000165",
+        "name":  "Thomas P. Tiffany",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WI07101"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000377",
+        "name":  "Mark Kelly",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "AZ",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0AZ00350"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000571",
+        "name":  "Cynthia M. Lummis",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "WY",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8WY00148",
+                        "S0WY00137"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "I000056",
+        "name":  "Darrell Issa",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  48,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA48024",
+                        "S8CA00135"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000250",
+        "name":  "Pete Sessions",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX03126"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000129",
+        "name":  "David G. Valadao",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  22,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA20094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000278",
+        "name":  "Tommy Tuberville",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0AL00230"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H000273",
+        "name":  "John W. Hickenlooper",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0CO00575"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H000601",
+        "name":  "Bill Hagerty",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0TN00169"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001212",
+        "name":  "Barry Moore",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8AL02171",
+                        "S6AL00476"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000019",
+        "name":  "Jay Obernolte",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  23,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA08135"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000397",
+        "name":  "Young Kim",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  40,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA39240"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000305",
+        "name":  "Sara Jacobs",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  51,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA49074"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B000825",
+        "name":  "Lauren Boebert",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CO",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CO03165"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001039",
+        "name":  "Kat Cammack",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL03175"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000472",
+        "name":  "Scott Franklin",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  18,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL15104"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000032",
+        "name":  "Byron Donalds",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  19,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL14186"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000593",
+        "name":  "Carlos A. Gimenez",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  28,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL26036"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000168",
+        "name":  "Maria Elvira Salazar",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  27,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8FL27185"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000788",
+        "name":  "Nikema Williams",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0GA05301"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001116",
+        "name":  "Andrew S. Clyde",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0GA09246"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001091",
+        "name":  "Ashley Hinson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IA01174"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001215",
+        "name":  "Mariannette Miller-Meeks",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IA02043"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000446",
+        "name":  "Randy Feenstra",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IA04145"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001211",
+        "name":  "Mary E. Miller",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IL",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IL15129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001214",
+        "name":  "Frank J. Mrvan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IN",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IN01150"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000929",
+        "name":  "Victoria Spartz",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IN05326"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000871",
+        "name":  "Tracey Mann",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KS",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0KS01123"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000148",
+        "name":  "Jake Auchincloss",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MA04192"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001136",
+        "name":  "Lisa C. McClain",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MI10287"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000470",
+        "name":  "Michelle Fischbach",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MN",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MN07091"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000305",
+        "name":  "Deborah K. Ross",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NC02125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000273",
+        "name":  "Teresa Leger Fernandez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NM",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NM03102"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000597",
+        "name":  "Andrew R. Garbarino",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NY02234"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000317",
+        "name":  "Nicole Malliotakis",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NY11078"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000486",
+        "name":  "Ritchie Torres",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NY15160"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B000740",
+        "name":  "Stephanie I. Bice",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0OK05205"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B000668",
+        "name":  "Cliff Bentz",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OR",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0OR02127"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000194",
+        "name":  "Nancy Mace",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0SC01394"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001086",
+        "name":  "Diana Harshbarger",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TN01118"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000246",
+        "name":  "Pat Fallon",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX04219"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000048",
+        "name":  "August Pfluger",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX11230"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000304",
+        "name":  "Ronny Jackson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX13228"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000026",
+        "name":  "Troy E. Nehls",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  22,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX22302"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000134",
+        "name":  "Beth Van Duyne",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  24,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX24209"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001213",
+        "name":  "Blake D. Moore",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0UT01205"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000086",
+        "name":  "Burgess Owens",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0UT04076"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001159",
+        "name":  "Marilyn Strickland",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WA10034"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000471",
+        "name":  "Scott Fitzgerald",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WI05113"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000145",
+        "name":  "Alex Padilla",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2CA00955"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000174",
+        "name":  "Jon Ossoff",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8GA06195",
+                        "S8GA00180"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000790",
+        "name":  "Raphael G. Warnock",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0GA00559"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000478",
+        "name":  "Claudia Tenney",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  24,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NY22051"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000595",
+        "name":  "Julia Letlow",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2LA05126",
+                        "S6LA00664"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001125",
+        "name":  "Troy A. Carter",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "LA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2LA02149"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001218",
+        "name":  "Melanie A. Stansbury",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NM",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NM01144"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000071",
+        "name":  "Jake Ellzey",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX06266"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001313",
+        "name":  "Shontel M. Brown",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH11169"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001126",
+        "name":  "Mike Carey",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH15228"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000474",
+        "name":  "Mike Flood",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NE01118"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000475",
+        "name":  "Brad Finstad",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MN",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MN01223"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000579",
+        "name":  "Patrick Ryan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  18,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NY19223"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "Y000067",
+        "name":  "Rudy Yakym III",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IN02295"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "Z000018",
+        "name":  "Ryan K. Zinke",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MT",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MT01041"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001319",
+        "name":  "Katie Boyd Britt",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2AL00145"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001227",
+        "name":  "Eric Schmitt",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2MO00544"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000479",
+        "name":  "John Fetterman",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6PA00274"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001220",
+        "name":  "Dale W. Strong",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AL05102"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001132",
+        "name":  "Elijah Crane",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AZ01354"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001133",
+        "name":  "Juan Ciscomani",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AZ02360"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000401",
+        "name":  "Kevin Kiley",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA03157"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001225",
+        "name":  "Kevin Mullin",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA14162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000400",
+        "name":  "Sydney Kamlager-Dove",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  37,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA37304"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000598",
+        "name":  "Robert Garcia",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  42,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA47188"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000620",
+        "name":  "Brittany Pettersen",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CO07045"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001314",
+        "name":  "Aaron Bean",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL04211"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001216",
+        "name":  "Cory Mills",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL07156"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000476",
+        "name":  "Maxwell Frost",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL10259"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000596",
+        "name":  "Anna Paulina Luna",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0FL13158"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000597",
+        "name":  "Laurel M. Lee",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL15241"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001217",
+        "name":  "Jared Moskowitz",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  23,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2FL22171"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001218",
+        "name":  "Richard McCormick",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0GA07273"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001129",
+        "name":  "Mike Collins",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4GA10071",
+                        "S6GA00390"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001219",
+        "name":  "James C. Moylan",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GU",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H2GU01031"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000487",
+        "name":  "Jill N. Tokuda",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "HI",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2HI02581"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000193",
+        "name":  "Zachary Nunn",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IA03119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000309",
+        "name":  "Jonathan L. Jackson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL01349"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000617",
+        "name":  "Delia C. Ramirez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL03162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001315",
+        "name":  "Nikki Budzinski",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL13153"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001225",
+        "name":  "Eric Sorensen",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "IL",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2IL17147"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001093",
+        "name":  "Erin Houchin",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6IN09143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001220",
+        "name":  "Morgan McGarvey",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "KY",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2KY03206"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "I000058",
+        "name":  "Glenn Ivey",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MD04315",
+                        "H2MD04232"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001221",
+        "name":  "Hillary J. Scholten",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0MI03316"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000307",
+        "name":  "John James",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MI",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MI10150",
+                        "S8MI00372"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000488",
+        "name":  "Shri Thanedar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MI13204"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000379",
+        "name":  "Mark Alford",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MO04207"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001316",
+        "name":  "Eric Burlison",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MO07143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000235",
+        "name":  "Mike Ezell",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MS",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MS04258"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000230",
+        "name":  "Donald G. Davis",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC02287"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000477",
+        "name":  "Valerie P. Foushee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC06114"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000246",
+        "name":  "Chuck Edwards",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC14050"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000398",
+        "name":  "Thomas H. Kean, Jr.",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NJ",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NJ07261"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001226",
+        "name":  "Robert Menendez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NJ08232"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000136",
+        "name":  "Gabe Vasquez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NM",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NM02191"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000598",
+        "name":  "Nick LaLota",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY01190"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000599",
+        "name":  "Daniel S. Goldman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY10308"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000599",
+        "name":  "Michael Lawler",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY17162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000600",
+        "name":  "Nicholas A. Langworthy",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  23,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY23228"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000601",
+        "name":  "Greg Landsman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH01194"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001222",
+        "name":  "Max L. Miller",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH16051"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001223",
+        "name":  "Emilia Strong Sykes",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH13264"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001317",
+        "name":  "Josh Brecheen",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OK02315"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001094",
+        "name":  "Val T. Hoyle",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OR04095"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001226",
+        "name":  "Andrea Salinas",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OR06066"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000602",
+        "name":  "Summer L. Lee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2PA18200"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000530",
+        "name":  "Christopher R. Deluzio",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  17,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2PA17103"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001223",
+        "name":  "Seth Magaziner",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "RI",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2RI02184"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000478",
+        "name":  "Russell Fry",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2SC07280",
+                        "S6SC04403"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "O000175",
+        "name":  "Andrew Ogles",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TN05446"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001224",
+        "name":  "Nathaniel Moran",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX01112"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001224",
+        "name":  "Keith Self",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX03290",
+                        "H2TX00064"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000603",
+        "name":  "Morgan Luttrell",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX08182"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000594",
+        "name":  "Monica De La Cruz",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  15,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX15124"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001130",
+        "name":  "Jasmine Crockett",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  30,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX30178",
+                        "S6TX00552"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001131",
+        "name":  "Greg Casar",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  35,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX35144"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001095",
+        "name":  "Wesley Hunt",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  38,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX07170",
+                        "S6TX00511"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000399",
+        "name":  "Jennifer A. Kiggans",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "VA",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2VA02064"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001318",
+        "name":  "Becca Balint",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VT",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2VT01076"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000600",
+        "name":  "Marie Gluesenkamp Perez",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2WA03217"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000135",
+        "name":  "Derrick Van Orden",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0WI03175"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001096",
+        "name":  "Harriet M. Hageman",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WY",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2WY00166",
+                        "S6WY00209"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000618",
+        "name":  "Pete Ricketts",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6NE00129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001227",
+        "name":  "Jennifer L. McClellan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4VA04066"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000380",
+        "name":  "Gabe Amo",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "RI",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4RI01265"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001228",
+        "name":  "Celeste Maloy",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4UT02296"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001201",
+        "name":  "Thomas R. Suozzi",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NY03247"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000402",
+        "name":  "Timothy M. Kennedy",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  26,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NY26078"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000480",
+        "name":  "Vince Fong",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  20,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CA20181"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000619",
+        "name":  "Michael A. Rulli",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4OH06165"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001229",
+        "name":  "LaMonica McIver",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NJ10176"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000829",
+        "name":  "Tony Wied",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WI08119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B000944",
+        "name":  "Sherrod Brown",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "OH",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH13033",
+                        "S6OH00163"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001197",
+        "name":  "Ben Sasse",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "NE",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S4NE00090"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000062",
+        "name":  "Dianne Feinstein",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0CA00199"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001084",
+        "name":  "David N. Cicilline",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "RI",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0RI01073"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001192",
+        "name":  "Chris Stewart",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2UT02324"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001222",
+        "name":  "George Santos",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NY03083"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001165",
+        "name":  "Kevin McCarthy",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  20,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CA22125"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000292",
+        "name":  "Bill Johnson",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0OH06189"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001038",
+        "name":  "Brian Higgins",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  26,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NY27076"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000604",
+        "name":  "Donald M. Payne, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NJ10154"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001297",
+        "name":  "Ken Buck",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CO",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0CO00237",
+                        "H4CO04090"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000579",
+        "name":  "Mike Gallagher",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WI",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6WI08155"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000032",
+        "name":  "Sheila Jackson Lee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  18,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4TX18054"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000096",
+        "name":  "Bill Pascrell, Jr.",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  9,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6NJ08118"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M000639",
+        "name":  "Robert Menendez",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NJ13075",
+                        "S6NJ00289"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000578",
+        "name":  "Matt Gaetz",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6FL01119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001320",
+        "name":  "Laphonza R. Butler",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "H001097",
+        "name":  "George S. Helmy",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000377",
+        "name":  "Kelly Armstrong",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "ND",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8ND00096"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C000141",
+        "name":  "Benjamin L. Cardin",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MD03177",
+                        "S6MD03177"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C000174",
+        "name":  "Thomas R. Carper",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "DE",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8DE00079"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001070",
+        "name":  "Robert P. Casey, Jr.",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6PA00217"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S000770",
+        "name":  "Debbie Stabenow",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8MI00281",
+                        "H6MI08163"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000464",
+        "name":  "Jon Tester",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "MT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S6MT00162"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001183",
+        "name":  "Joe Manchin, III",
+        "chamber":  "Senate",
+        "party":  "Democrat",
+        "state":  "WV",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0WV00090"
+                    ],
+        "note":  "Changed party from Democrat to Independent during the 118th"
+    },
+    {
+        "bioguide_id":  "B000574",
+        "name":  "Earl Blumenauer",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "OR",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6OR03064"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001275",
+        "name":  "Larry Bucshon",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0IN08114"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001248",
+        "name":  "Michael C. Burgess",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  26,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2TX26093"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000615",
+        "name":  "Jeff Duncan",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0SC03077"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "E000215",
+        "name":  "Anna G. Eshoo",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA12098"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000377",
+        "name":  "Kay Granger",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6TX12060"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000564",
+        "name":  "Doug Lamborn",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CO",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6CO05159"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000551",
+        "name":  "Barbara Lee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  12,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA09060"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000569",
+        "name":  "Blaine Luetkemeyer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MO",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MO09153"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001156",
+        "name":  "Patrick T. McHenry",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4NC10047"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001159",
+        "name":  "Cathy McMorris Rodgers",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WA05077"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000179",
+        "name":  "Grace F. Napolitano",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  31,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA34068"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000599",
+        "name":  "Bill Posey",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8FL15107"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000576",
+        "name":  "C. A. Dutch Ruppersberger",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MD02160"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001177",
+        "name":  "Gregorio Kilili Camacho Sablan",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MP",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H8MP00041"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001168",
+        "name":  "John P. Sarbanes",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MD03292"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001191",
+        "name":  "Kyrsten Sinema",
+        "chamber":  "Senate",
+        "party":  "Independent",
+        "state":  "AZ",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AZ09019",
+                        "S8AZ00197"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001097",
+        "name":  "Tony Cárdenas",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  29,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA28113"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000380",
+        "name":  "Daniel T. Kildee",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MI",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2MI05119"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000382",
+        "name":  "Ann M. Kuster",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NH",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NH02181"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000815",
+        "name":  "Brad R. Wenstrup",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OH02085"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001090",
+        "name":  "Matt Cartwright",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2PA17079"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "K000381",
+        "name":  "Derek Kilmer",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "WA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2WA06129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000577",
+        "name":  "Garret Graves",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "LA",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4LA06153"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001195",
+        "name":  "Alexander X. Mooney",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "WV",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4WV02080"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "F000465",
+        "name":  "A. Drew Ferguson IV",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6GA03113"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000582",
+        "name":  "Jenniffer González-Colón",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "PR",
+        "district":  0,
+        "is_delegate":  true,
+        "fec_ids":  [
+                        "H6PR00082"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000589",
+        "name":  "Debbie Lesko",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AZ",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8AZ08158"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000826",
+        "name":  "Susan Wild",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "PA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8PA15229"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000618",
+        "name":  "Katie Porter",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  47,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8CA45130"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000615",
+        "name":  "Greg Pence",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8IN06129"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "T000483",
+        "name":  "David J. Trone",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MD",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H6MD08549"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000616",
+        "name":  "Dean Phillips",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MN",
+        "district":  3,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MN03143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "A000376",
+        "name":  "Colin Z. Allred",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  32,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TX32098"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001209",
+        "name":  "Abigail Davis Spanberger",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VA07094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000825",
+        "name":  "Jennifer Wexton",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  10,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VA10106"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001310",
+        "name":  "Mike Braun",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "IN",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8IN00171"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000615",
+        "name":  "Mitt Romney",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "UT",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S8UT00176",
+                        "S4MA00143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001311",
+        "name":  "Dan Bishop",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NC",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NC09187"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000061",
+        "name":  "Mike Garcia",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  27,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA25105"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001054",
+        "name":  "Jerry L. Carl",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "AL",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0AL01055"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001135",
+        "name":  "Michelle Steel",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  45,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0CA48198"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000266",
+        "name":  "Jake LaTurner",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "KS",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0KS02188"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001224",
+        "name":  "Cori Bush",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "MO",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8MO01143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000103",
+        "name":  "Matthew M. Rosendale, Sr.",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "MT",
+        "district":  2,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4MT00050"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001135",
+        "name":  "Kathy E. Manning",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NC13067"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "B001223",
+        "name":  "Jamaal Bowman",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NY",
+        "district":  16,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0NY16143"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000595",
+        "name":  "Bob Good",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "VA",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0VA05160"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "P000619",
+        "name":  "Mary Sattler Peltola",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "AK",
+        "district":  0,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AK01158"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000633",
+        "name":  "John S. Duarte",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA13131"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001134",
+        "name":  "Yadira Caraveo",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CO",
+        "district":  8,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CO08020"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "N000194",
+        "name":  "Wiley Nickel",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC14019"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "J000308",
+        "name":  "Jeff Jackson",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NC",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NC14076"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "D000632",
+        "name":  "Anthony D’Esposito",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY04277"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001221",
+        "name":  "Marcus J. Molinaro",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  19,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY19127"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000828",
+        "name":  "Brandon Williams",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "NY",
+        "district":  22,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2NY22212"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001135",
+        "name":  "Lori Chavez-DeRemer",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "OR",
+        "district":  5,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OR05209"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000604",
+        "name":  "Greg Lopez",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CO",
+        "district":  4,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4CO04348"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000605",
+        "name":  "Erica Lee Carter",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "TX",
+        "district":  18,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H4TX18245"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "V000137",
+        "name":  "J.D. Vance",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "OH",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S2OH00436"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "R000595",
+        "name":  "Marco Rubio",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0FL00338"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "W000823",
+        "name":  "Michael Waltz",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "FL",
+        "district":  6,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8FL06148"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000551",
+        "name":  "Raúl M. Grijalva",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "AZ",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2AZ07070"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001078",
+        "name":  "Gerald E. Connolly",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "VA",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8VA11062"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000590",
+        "name":  "Mark E. Green",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TN",
+        "district":  7,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8TN07076"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001207",
+        "name":  "Mikie Sherrill",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "NJ",
+        "district":  11,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8NJ11142"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000596",
+        "name":  "Marjorie Taylor Greene",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "GA",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0GA06192"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "L000578",
+        "name":  "Doug LaMalfa",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "CA",
+        "district":  1,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA02142",
+                        "H2CA01144"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "M001190",
+        "name":  "Markwayne Mullin",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "OK",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2OK02083",
+                        "S2OK00186"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001193",
+        "name":  "Eric Swalwell",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "CA",
+        "district":  14,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2CA15094"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000594",
+        "name":  "Tony Gonzales",
+        "chamber":  "House",
+        "party":  "Republican",
+        "state":  "TX",
+        "district":  23,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H0TX35015"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "C001127",
+        "name":  "Sheila Cherfilus-McCormick",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "FL",
+        "district":  20,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H8FL20032"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "S001157",
+        "name":  "David Scott",
+        "chamber":  "House",
+        "party":  "Democrat",
+        "state":  "GA",
+        "district":  13,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "H2GA13012"
+                    ],
+        "note":  ""
+    },
+    {
+        "bioguide_id":  "G000359",
+        "name":  "Lindsey Graham",
+        "chamber":  "Senate",
+        "party":  "Republican",
+        "state":  "SC",
+        "district":  null,
+        "is_delegate":  false,
+        "fec_ids":  [
+                        "S0SC00149",
+                        "H4SC03087"
+                    ],
+        "note":  ""
+    }
+]

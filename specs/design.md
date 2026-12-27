@@ -1,11 +1,11 @@
-﻿# Design - Congress Finance Tables (v0.6)
+﻿# Design - Congress Finance Tables (v0.7)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 
   congress-legislators JSON --> [01 roster] --> data/raw/roster_118.json
   FEC OpenFEC API          --> [02 fec]    --> data/raw/fec/<candidate_id>.json (cache)
-  roster + FEC cache       --> [03 build]  --> data/processed/members_118.json + .csv
+  frozen roster + FEC cache --> [03 build]  --> data/processed/members_118.json + .csv
                                               --> docs/data/members_118.json
   docs/index.html (vanilla JS) loads the JSON --> GitHub Pages
 
@@ -31,6 +31,9 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   it ended (e.g. "Moved to the Senate during the 118th"). Schiff and Kim
   show as House; Manchin shows as Democrat.
 - Output: one record per person (bioguide ID = unique key).
+- Frozen copy: data/snapshots/roster_118.json (554 records). Script 03 reads
+  this copy. Script 01 only writes to data/raw/. SHA256:
+  B879BFE42E715AE2C2331A98B506424EE1565ED21ACBAD4E14579C0C2ECC1D92
 
 ## 4. Script 02 - FEC pull (src/02_get_fec.ps1)
 - For each FEC candidate ID on a member: GET candidate totals for all cycles
@@ -111,4 +114,5 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   the first-term rule alone would show Manchin as Independent.
 - 2026-12-20: IDs starting with P are skipped in the sums (section 5, R20).
 - 2026-12-20: Committee totals fill gaps in candidate totals (section 4).
+- 2026-12-27: CG-23 -> option A, commit the frozen 118th roster (section 3).
 
