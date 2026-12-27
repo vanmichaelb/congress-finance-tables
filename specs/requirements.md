@@ -1,4 +1,4 @@
-﻿# Requirements - Congress Finance Tables (v0.5)
+﻿# Requirements - Congress Finance Tables (v0.6)
 
 ## 1. Purpose
 Publish free, interactive, ranked tables of campaign-finance data for every
@@ -56,6 +56,9 @@ later supply card stats for the Congress battle card game.
 ## 6. Known limitations
 - L1. FEC records from early cycles are less complete; lifetime totals for
   long-serving members may be understated. Shown as a note on the table.
+- L2. Totals add up all of a member's House and Senate campaigns as the FEC
+  publishes them. Money moved between a member's own campaigns can be counted
+  twice. Shown as a note on the table.
 
 ## 7. Out of scope (v1)
 - The card game, NFTs, portraits/card art, the 119th Congress (next, using the same workflow).
@@ -82,3 +85,5 @@ later supply card stats for the Congress battle card game.
 - 2026-12-20: Presidential campaign money is left out (R20). The source does
   not list a presidential ID for everyone who ran (e.g. Sanders).
 - 2026-12-27: The 118th roster is frozen and committed to the repo (R15, R18).
+- 2026-12-27: Totals are kept as the FEC publishes them; transfers are not
+  subtracted (L2).

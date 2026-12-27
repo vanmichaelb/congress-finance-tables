@@ -57,7 +57,7 @@ Each task links to the requirement (R#) or design item it serves.
 ## Phase 5 - Web page (R10, R12)
 - [ ] T5.1 docs/index.html: load JSON, render table, rounded $ with hover
 - [ ] T5.2 Sort by header click; search; chamber/party/state filters
-- [ ] T5.3 Footer: sources, pulled_at, limitation L1; chamber/party colours
+- [ ] T5.3 Footer: sources, pulled_at, limitations L1 and L2; chamber/party colours
 - [ ] T5.4 Turn on GitHub Pages (main branch, /docs folder)
       Done when: live URL works on laptop and phone.
 

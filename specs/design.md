@@ -1,4 +1,4 @@
-﻿# Design - Congress Finance Tables (v0.7)
+﻿# Design - Congress Finance Tables (v0.8)
 
 ## 1. Overview
 Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
@@ -55,6 +55,11 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
     cycle_self (candidate contributions + candidate loans)
   - lifetime_receipts = sum of receipts over every cycle up to and
     including the stat cycle (2022 for the 118th); later cycles ignored (R5)
+- Transfers are not subtracted (L2). A member with a 2022 record under two or
+  more House/Senate IDs (Welch, James) gets a line in `note`: "Total combines
+  2 campaigns; money moved between them may be counted twice". The build also
+  prints their cycle rank with and without the possible overlap: the smaller
+  of transfers in and transfers out, which is a ceiling, not a measured amount.
 - No cycle-2022 record at all -> has_cycle_data = false, ranks left blank.
 - Ranks (both chambers together), standard competition ranking (1, 2, 2, 4):
   - cycle_rank by cycle_receipts
@@ -72,14 +77,14 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
   bioguide_id, name, chamber, party, state, district, is_delegate,
   fec_ids[], has_cycle_data, cycle_receipts, cycle_individual, cycle_pac,
   cycle_self, cycle_rank, lifetime_receipts, career_rank, career_tier,
-  note (empty unless chamber or party changed during the Congress)
+  note (chamber or party change, or two campaigns combined; otherwise empty)
 
 ## 7. Web page (docs/index.html)
 - Plain HTML + vanilla JavaScript, no build step, no framework.
 - Loads docs/data/members_118.json; renders a sortable table.
 - Controls: search box (name), filters (chamber, party, state), click headers to sort.
 - Default sort: cycle_rank ascending. No-data rows shown at the bottom with a flag.
-- Footer: sources, pulled_at date, note for limitation L1.
+- Footer: sources, pulled_at date, notes for limitations L1 and L2.
 - Chamber and party colours (carry over to the card game later).
 - Dollars shown rounded ($1.2M, $850K); exact value on hover (title attribute).
   CSV keeps exact values.
@@ -115,4 +120,7 @@ Three PowerShell 5.1 scripts build the data; one static HTML page shows it.
 - 2026-12-20: IDs starting with P are skipped in the sums (section 5, R20).
 - 2026-12-20: Committee totals fill gaps in candidate totals (section 4).
 - 2026-12-27: CG-23 -> option A, commit the frozen 118th roster (section 3).
+- 2026-12-27: CG-24 -> option A, FEC totals as published plus a note
+  (section 5, L2). Possible 2022 overlap: Welch up to 2,116,628.57, James up
+  to 217,032.28.
 
